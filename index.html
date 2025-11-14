@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sialvi | Taste is everything</title>
+  <link rel="stylesheet" href="/styles/style.css" />
+  <link rel="icon" href="/assets/icons/favicon_io/favicon.ico" />
+  <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+</head>
+
+<body>
+  <main>
+    
+  <!-- HEADER -->
+  <header>
+    <div role="navigation" class="logo">
+      <a href="/index.html" role="Logo" class="logo">
+        <img src="/assets/icons/logo.png" alt="Logo" />
+      </a>
+    </div>
+    <nav role="navigation">
+      <a href="/index.html" role="navigation" target="_blank">Home</a>
+      <a href="#menu" role="navigation">Menu</a>
+      <a href="#order-form" role="navigation">Order</a>
+      <a href="#about" role="navigation">About</a>
+    </nav>
+    <div class="search-box">
+      <input role="searchbox" type="text" placeholder="Search your tea..." />
+      <a href="#menu">
+        <img src="/assets/icons/search.png" alt="USER" role="icon" id="search-img" />
+      </a>
+    </div>
+    <div class="icons">
+      <a href="#menu"><img src="/assets/icons/cart.png" title="Cart-Items" /></a>
+      <a href="#order-form"><img src="/assets/icons/user.png" title="Login" /></a>
+    </div>
+  </header>
+  <!-- Banner Section -->
+  <section id="banner">
+    <div class="banner-content">
+      <h1>Welcome to Sialvi Tea Stall</h1>
+      <p>Freshly brewed tea, made with love every day.</p>
+      <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+  </section>
+  <!-- About Section -->
+  <section id="about">
+    <article>
+      <h3>About Us</h3>
+      <p>
+        Welcome to <strong>Sialvi Tea Stall</strong> — a cozy corner where the
+        aroma of freshly brewed tea fills the air and every cup tells a story.
+        Since our humble beginning, we’ve been passionate about serving
+        authentic, hand-crafted tea that warms the heart and refreshes the
+        soul. Whether it’s the classic karak chai, soothing green tea, or a
+        creamy doodh patti, every sip at Sialvi Tea Stall is made with love
+        and care.
+      </p>
+      <p>
+        We believe tea is more than just a drink — it’s a way to connect. From
+        early-morning workers to late-night thinkers, our stall has been a
+        friendly stop for everyone seeking comfort, flavor, and a smile. We
+        take pride in using only the finest tea leaves and natural
+        ingredients, ensuring every cup captures the true essence of
+        hospitality.
+      </p>
+      <p>
+        So, take a break, sip your favorite brew, and experience the warmth of
+        tradition at
+        <strong>Sialvi Tea Stall</strong> — where every cup feels like home.
+      </p>
+    </article>
+  </section>
+  <!-- Menu Section -->
+  <section id="menu">
+    <h3>Our Menu</h3>
+    <div class="menu-container">
+      <menu class="special-menu">
+        <h4>Top 5 Special Items</h4>
+        <ol>
+          <li>Signature Karak Chai</li>
+          <li>Sialvi Doodh Patti</li>
+          <li>Elaichi Special Tea</li>
+          <li>Masala Chai</li>
+          <li>Ginger Honey Green Tea</li>
+        </ol>
+      </menu>
+
+      <menu class="regular-menu">
+        <h4>Regular Menu Items</h4>
+        <ul>
+          <li>Simple Black Tea</li>
+          <li>Lemon Tea</li>
+          <li>Green Tea</li>
+          <li>Cold Coffee</li>
+          <li>Snacks & Biscuits</li>
+        </ul>
+      </menu>
+    </div>
+    <div class="menu-btn">
+      <a href="#menu" class="btn">See All Menu Items</a>
+    </div>
+  </section>
+  <!-- Table Section -->
+  <section id="table">
+    <h3>More at Sialvi Tea Stall</h3>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Menu</th>
+          <th>Services</th>
+          <th>Books</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <ul>
+              <li>Coffee</li>
+              <li>Tea</li>
+              <li>Snacks</li>
+            </ul>
+          </td>
+          <td>Free WiFi</td>
+          <td>
+            <ol>
+              <li>CookBooks</li>
+              <li>Travel Guides</li>
+            </ol>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <ul>
+              <li>Pasta</li>
+              <li>Burgers</li>
+            </ul>
+          </td>
+          <td>Home Delivery</td>
+          <td>
+            <ol>
+              <li>Fiction</li>
+              <li>Non-Fiction</li>
+            </ol>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <ul>
+              <li>Desserts</li>
+              <li>Shakes</li>
+            </ul>
+          </td>
+          <td>Event Hosting</td>
+          <td>
+            <ol>
+              <li>Magazines</li>
+              <li>Journals</li>
+            </ol>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+  <!-- Order Section -->
+  <section id="order-form">
+    <h3>Place Your Order</h3>
+
+    <form action="#" method="post">
+      <label for="client-name">Client Name:</label>
+      <input type="text" id="client-name" name="client-name" placeholder="Enter your name" required />
+
+      <label for="menu-name">Menu Name:</label>
+      <select id="menu-name">
+        <option value="chai">Chai</option>
+        <option value="karahi" selected>Karahi</option>
+        <option value="beef">Beef</option>
+        <option value="shake">Shake</option>
+      </select>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required />
+
+      <button type="submit">Submit Order</button>
+    </form>
+  </section>
+  </main>
+  <footer id="footer">
+    <div id="footer-links">
+      <p>&copy; 2025 Sialvi Tea Stall. All rights reserved.</p>
+      <nav id="footer-nav">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Contact Us</a>
+      </nav>
+    </div>
+     <div class="social">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+  </footer>
+  <script src="/scripts/script.js"></script>
+</body>
+
+</html>
